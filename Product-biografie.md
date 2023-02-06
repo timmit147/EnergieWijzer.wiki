@@ -81,3 +81,9 @@ Je kan ook op deze website een test doen of je huis duurzaam is en geeft dan tip
 
 # Persona's
 Piet 30 jaar wil een huis kopen in Amersfoort. Hij wil weten hoeveel energie hij gaat verbruiken per maand. Piet wil een goedkope energie maatschappij hebben maar tegelijkertijd ook niet te veel CO2 uitstoten. Hij zit te denken om te investeren in zijn huis door zonnepanelen te kopen of het huis goed te isoleren. Piet wil zijn huis zo duurzaam mogelijk maken maar weet niet wat alle mogelijkheden zijn.
+
+
+Bespreking SB
+Ik had vandaag een bespreking met social brothers en tips die mij gaven was dat ik beter kon communiceren in mijn project en meer secure opleveren van producten. Ook hadden we besproken dat Wordpress niet goed tot stand komt in mijn project en hadden we een andere optie besproken Headless Wordpress. Hierdoor ben ik meer flexibel in mijn project doordat ik zelf kan bepalen met welke code ik werk tijdens het project en ik niet vast zit aan PHP code. Dit vind ik zelf fijner omdat ik geen voorstander ben van het werken in PHP. De vraag is alleen of dit veel werk is om te maken en dat het niet mijn project gaat overnemen. 
+
+Ik moest ook nog even de planning doorgeven van de dagen dat ik naar school moet komen.
