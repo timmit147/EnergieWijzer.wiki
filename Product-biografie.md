@@ -59,4 +59,23 @@ Ik vind dit ook interessant dat je tegen de gebruiker kan zeggen dat je 64% proc
 
 ![Energy-infographic-update-600x360px](https://user-images.githubusercontent.com/29665951/216996630-f37a5eeb-9abf-485d-b781-af7853e9098c.jpg)
 
+Ik vind dit een goede oplossing maar dit is heel erg druk en niet mooi gestyled.
+
+![tablet_App](https://user-images.githubusercontent.com/29665951/216999632-a8d41094-8f44-45b0-93a1-6b080da6b353.jpg)
+
+Ik vind dit idee heel handig dat je de moeilijkheid prioriteit en kosten kan zien wanneer je het wil aanpassen.
+
+![website_graphic](https://user-images.githubusercontent.com/29665951/217001664-5e10785f-8ee2-46f2-beb7-601367ef0d72.jpg)
+
+Een goede bron is https://www.verbeterjehuis.nl/ waar allemaal tips staan om je huis te verbeteren maar dit is vooral veel tekst die je moet lezen en niet dat je kan vergelijken met je eigen huis. Er word gesproken over subsidies van de overheid en dit maakt het heel interessant voor gebruikers en een goede call to action. 
+
+**Deze bron onthouden https://www.verbeterjehuis.nl/**
+**Subsidies toevoegen in het project**
+
+![Untitled](https://user-images.githubusercontent.com/29665951/217003284-08498236-b56f-468d-a281-ee13c545d60f.png)
+
+Je kan ook op deze website een test doen of je huis duurzaam is en geeft dan tips wat je kan verbeteren https://www.verbeterjehuis.nl/wizard/. Dit is heel handig maar het geeft geen producten of dienste die je nu kunt kopen om je huis te verduurzamen en mijn doel is de gebruiker direct een actie te geven om zijn energieverbruik te verminderen.
+
+
+![Untitled](https://user-images.githubusercontent.com/29665951/217004200-1022e77a-f8fd-4209-98d6-7ab42f2eaad9.png)
 
