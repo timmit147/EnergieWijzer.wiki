@@ -4,7 +4,7 @@ Ik heb gekozen om te werken in GitHub omdat ik hier makkelijk feedback kan krijg
 Mijn taken zijn ingedeeld in weken zodat ik goed kan zien wat ik elke week af moet hebben.
 
 
-# Feedback school
+# Feedback school 1
 De eerste dag dat ik naar school moest komen had ik kennis gemaakt met de groep waar kennis mee kan delen en feedback kan krijgen. Ik had uitgelegd wie ik was en informatie gegeven over het project. 
 
 ## Feedback
@@ -27,3 +27,8 @@ Ik had een aantal feedback punten kregen op basis van mijn project voorstel.
 * Multi savings app?
 * App creëren dat alle informatie in een venster toont
 * Wat is er nu en is er behoeften naar?
+
+## Conclusies
+Uit deze feedback heb ik besloten om het meer te richten op geld omdat deze doelgroep mij meer aanspreekt dan milieu.
+Ik wil de consument en de bedrijven goed opsplitsten zodat hierdoor geen verwarring gaat ontstaan.
+Ik zie veel advies en tips terug komen in de feedback en dat wil ik ook terug laten komen in het project.
