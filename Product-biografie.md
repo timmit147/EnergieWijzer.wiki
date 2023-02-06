@@ -32,3 +32,31 @@ Ik had een aantal feedback punten kregen op basis van mijn project voorstel.
 Uit deze feedback heb ik besloten om het meer te richten op geld omdat deze doelgroep mij meer aanspreekt dan milieu.
 Ik wil de consument en de bedrijven goed opsplitsten zodat hierdoor geen verwarring gaat ontstaan.
 Ik zie veel advies en tips terug komen in de feedback en dat wil ik ook terug laten komen in het project.
+
+# Concurrentie onderzoek
+
+Ik heb gekeken wat er al bestaat en gekeken wat ik mis of wat beter kan.
+
+Ik vind deze heel goed omdat de gebruiker direct ziet hoeveel gemiddeld energie kost per apparaat. Wat ik vooral wil doen is dit voor de gebruiker persoonlijker maken door bijvoorbeeld zijn eigen gegevens te laten invullen. Het kost bijvoorbeeld 0.07 cent voor 8 uur computeren en dat je bijvoorbeeld kan invullen hoeveel je per dag computert en je dit dan kan zien per week of maand.
+
+**Onthouden dag data omzetten naar week of maand data**
+
+![Document](https://user-images.githubusercontent.com/29665951/216992933-1afc8bb4-08fb-4c30-bf02-9462d5569132.jpg)
+
+Veel informatie over energie verbruik heeft veel tabellen en grafieken dat informatie geeft over hoeveel een persoon verbruikt maar dit vind ik zelf niet fijn lezen.
+
+![energy-management-dashboard](https://user-images.githubusercontent.com/29665951/216994110-fdb78316-b00e-4a1f-86c8-2ba08a591eac.png)
+
+Ik vind dit voorbeeld goed omdat je in een huis kan kijken en precies kan zien hoeveel energie elk stuk elektronica verbruikt. Dit kan je ook goed interactief maken door te klikken op een object.
+
+![how-much-energy-do-home-appliances-use](https://user-images.githubusercontent.com/29665951/216995134-af7c56b6-cc86-4878-b0aa-2924aeffbb68.jpg)
+
+Ik vind dit ook intresant uit zien dat je precies kan zien wat het meeste verbruikt maak dit gaat al snel lijken op een grafiek.
+
+![Residential-Energy-Use-by-Appliance-1](https://user-images.githubusercontent.com/29665951/216995906-c96fa655-abe0-4703-af8c-a106c3ad2716.jpg)
+
+Ik vind dit ook interessant dat je tegen de gebruiker kan zeggen dat je 64% procent kan besparen op energie of bespaar 100 euro per maand. Dit is een goede call to action om de gebruiker binnen te halen. Ik kan ook iets doen met kwaliteiten van een product a label is dan het beste en als je een f label hebt ik kan adviseren dat je met het gebruik van een a label je 20 euro kan besparen per jaar.
+
+![Energy-infographic-update-600x360px](https://user-images.githubusercontent.com/29665951/216996630-f37a5eeb-9abf-485d-b781-af7853e9098c.jpg)
+
+
