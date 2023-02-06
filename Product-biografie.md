@@ -80,4 +80,4 @@ Je kan ook op deze website een test doen of je huis duurzaam is en geeft dan tip
 ![Untitled](https://user-images.githubusercontent.com/29665951/217004200-1022e77a-f8fd-4209-98d6-7ab42f2eaad9.png)
 
 # Persona's
-
+Piet 30 jaar wil een huis kopen in Amersfoort. Hij wil weten hoeveel energie hij gaat verbruiken per maand. Piet wil een goedkope energie maatschappij hebben maar tegelijkertijd ook niet te veel CO2 uitstoten. Hij zit te denken om te investeren in zijn huis door zonnepanelen te kopen of het huis goed te isoleren. Piet wil zijn huis zo duurzaam mogelijk maken maar weet niet wat alle mogelijkheden zijn.
