@@ -102,11 +102,11 @@ Ik heb schetsen gemaakt op basis van deze criteria:
 
 Ik heb een aantal schetsen gemaakt om een beter idee te krijgen hoe het project er uit kan gaat zien en wat ik precies wil gaan maken. 
 
-
+[[https://user-images.githubusercontent.com/29665951/217247463-66f69481-bf98-4187-90b6-6762222c6b68.jpg|width=600px]]
 
 Het idee dat ik wil uitwerken is het huis dat laat zien wat je kan verduurzamen. Het is interactief omdat je kan klikken op het huis en informatie krijgen hierover. Bedrijven kunnen hier hun bedrijf premoten of de overheid kan de consument hierbij goed informeren. Dit concept is informatief waarbij de gebruiker een keuze kan maken om zijn huis te verduurzamen.
 
-Schets van de huis schetsen.
+[[https://user-images.githubusercontent.com/29665951/217247486-6ee7ab3b-f2ff-4282-903d-d158f28cab61.jpg|width=600px]]
 
 Ik had ook een aantal bronnen gevonden die handig kunnen zijn in mijn project 
 https://www.consumentenbond.nl/isolatie/spouwmuurisolatie
