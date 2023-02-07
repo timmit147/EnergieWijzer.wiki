@@ -1,3 +1,15 @@
+# Project voorstel
+Dit is een link naar mijn projectvoorstel
+
+[Projectvoorstel v5.pdf](https://github.com/timmit147/EnergieWijzer/files/10675158/Projectvoorstel.v5.pdf)
+
+Mijn eerste projectvoorstel was dat ik gebruikers wilden informeren over de gevolgen van keuzes in de politiek en miscommunicatie voorkomen. Dit idee was toch te ambitieus en heb gekozen om het te houden op keuzes van energieverbruik. 
+
+Mijn derde project voorstel ging over heel Nederland en waar energie vandaan komt en wilden dit uitwerken in een kaart. Door besprekingen ben ik er achter gekomen dat dit onderwerp heel erg breed is en heb ik het verkleint naar het energie verbruik in huis. Doordat het projectvoorstel in verkleind heeft het gebruik van een kaart geen nut meer en heb dit daarom gekozen dit te verwijderen uit het concept.
+
+
+
+
 # Setup GitHub
 Ik heb gekozen om te werken in GitHub omdat ik hier makkelijk feedback kan krijgen op mijn code en hier ook direct mijn documentatie ik kan schijven.
 
