@@ -80,10 +80,35 @@ Je kan ook op deze website een test doen of je huis duurzaam is en geeft dan tip
 ![Untitled](https://user-images.githubusercontent.com/29665951/217004200-1022e77a-f8fd-4209-98d6-7ab42f2eaad9.png)
 
 # Persona's
+![blonde-man-gelukkige-uitdrukking_1194-2873](https://user-images.githubusercontent.com/29665951/217241380-6b225713-2bf7-4069-8f16-2e842246c555.jpg)
 Piet 30 jaar wil een huis kopen in Amersfoort. Hij wil weten hoeveel energie hij gaat verbruiken per maand. Piet wil een goedkope energie maatschappij hebben maar tegelijkertijd ook niet te veel CO2 uitstoten. Hij zit te denken om te investeren in zijn huis door zonnepanelen te kopen of het huis goed te isoleren. Piet wil zijn huis zo duurzaam mogelijk maken maar weet niet wat alle mogelijkheden zijn.
 
 
-Bespreking SB
+# Bespreking SB
 Ik had vandaag een bespreking met social brothers en tips die mij gaven was dat ik beter kon communiceren in mijn project en meer secure opleveren van producten. Ook hadden we besproken dat Wordpress niet goed tot stand komt in mijn project en hadden we een andere optie besproken Headless Wordpress. Hierdoor ben ik meer flexibel in mijn project doordat ik zelf kan bepalen met welke code ik werk tijdens het project en ik niet vast zit aan PHP code. Dit vind ik zelf fijner omdat ik geen voorstander ben van het werken in PHP. De vraag is alleen of dit veel werk is om te maken en dat het niet mijn project gaat overnemen. 
 
 Ik moest ook nog even de planning doorgeven van de dagen dat ik naar school moet komen.
+
+# schetsen
+
+Ik heb schetsen gemaakt op basis van deze criteria:
+* Het product moet interactief zijn
+* Het product moet waarden hebben op de markt
+* De doelgroep wil het kunnen gebruiken
+* Het moet passen bij de doelen en eisen van de persona's
+
+
+
+Ik heb een aantal schetsen gemaakt om een beter idee te krijgen hoe het project er uit kan gaat zien en wat ik precies wil gaan maken. 
+
+
+
+Het idee dat ik wil uitwerken is het huis dat laat zien wat je kan verduurzamen. Het is interactief omdat je kan klikken op het huis en informatie krijgen hierover. Bedrijven kunnen hier hun bedrijf premoten of de overheid kan de consument hierbij goed informeren. Dit concept is informatief waarbij de gebruiker een keuze kan maken om zijn huis te verduurzamen.
+
+Schets van de huis schetsen.
+
+Ik had ook een aantal bronnen gevonden die handig kunnen zijn in mijn project 
+https://www.consumentenbond.nl/isolatie/spouwmuurisolatie
+https://www.eigenhuis.nl/verduurzamen/maatregelen/isoleren-en-ventileren/spouwmuurisolatie
+
+
