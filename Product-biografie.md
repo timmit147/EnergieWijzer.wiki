@@ -41,43 +41,44 @@ Ik vind deze heel goed omdat de gebruiker direct ziet hoeveel gemiddeld energie 
 
 **Onthouden dag data omzetten naar week of maand data**
 
-![Document](https://user-images.githubusercontent.com/29665951/216992933-1afc8bb4-08fb-4c30-bf02-9462d5569132.jpg)
+[[https://user-images.githubusercontent.com/29665951/216992933-1afc8bb4-08fb-4c30-bf02-9462d5569132.jpg|width=600px]]
+
+
 
 Veel informatie over energie verbruik heeft veel tabellen en grafieken dat informatie geeft over hoeveel een persoon verbruikt maar dit vind ik zelf niet fijn lezen.
 
-![energy-management-dashboard](https://user-images.githubusercontent.com/29665951/216994110-fdb78316-b00e-4a1f-86c8-2ba08a591eac.png)
+[[https://user-images.githubusercontent.com/29665951/216994110-fdb78316-b00e-4a1f-86c8-2ba08a591eac.png|width=600px]]
 
 Ik vind dit voorbeeld goed omdat je in een huis kan kijken en precies kan zien hoeveel energie elk stuk elektronica verbruikt. Dit kan je ook goed interactief maken door te klikken op een object.
 
-![how-much-energy-do-home-appliances-use](https://user-images.githubusercontent.com/29665951/216995134-af7c56b6-cc86-4878-b0aa-2924aeffbb68.jpg)
+[[https://user-images.githubusercontent.com/29665951/216995134-af7c56b6-cc86-4878-b0aa-2924aeffbb68.jpg|width=600px]]
 
 Ik vind dit ook intresant uit zien dat je precies kan zien wat het meeste verbruikt maak dit gaat al snel lijken op een grafiek.
 
-![Residential-Energy-Use-by-Appliance-1](https://user-images.githubusercontent.com/29665951/216995906-c96fa655-abe0-4703-af8c-a106c3ad2716.jpg)
+[[https://user-images.githubusercontent.com/29665951/216995906-c96fa655-abe0-4703-af8c-a106c3ad2716.jpg|width=600px]]
 
 Ik vind dit ook interessant dat je tegen de gebruiker kan zeggen dat je 64% procent kan besparen op energie of bespaar 100 euro per maand. Dit is een goede call to action om de gebruiker binnen te halen. Ik kan ook iets doen met kwaliteiten van een product a label is dan het beste en als je een f label hebt ik kan adviseren dat je met het gebruik van een a label je 20 euro kan besparen per jaar.
 
-![Energy-infographic-update-600x360px](https://user-images.githubusercontent.com/29665951/216996630-f37a5eeb-9abf-485d-b781-af7853e9098c.jpg)
+[[https://user-images.githubusercontent.com/29665951/216996630-f37a5eeb-9abf-485d-b781-af7853e9098c.jpg|width=600px]]
 
 Ik vind dit een goede oplossing maar dit is heel erg druk en niet mooi gestyled.
 
-![tablet_App](https://user-images.githubusercontent.com/29665951/216999632-a8d41094-8f44-45b0-93a1-6b080da6b353.jpg)
+[[https://user-images.githubusercontent.com/29665951/216999632-a8d41094-8f44-45b0-93a1-6b080da6b353.jpg|width=600px]]
 
 Ik vind dit idee heel handig dat je de moeilijkheid prioriteit en kosten kan zien wanneer je het wil aanpassen.
 
-![website_graphic](https://user-images.githubusercontent.com/29665951/217001664-5e10785f-8ee2-46f2-beb7-601367ef0d72.jpg)
+[[https://user-images.githubusercontent.com/29665951/217001664-5e10785f-8ee2-46f2-beb7-601367ef0d72.jpg|width=600px]]
 
 Een goede bron is https://www.verbeterjehuis.nl/ waar allemaal tips staan om je huis te verbeteren maar dit is vooral veel tekst die je moet lezen en niet dat je kan vergelijken met je eigen huis. Er word gesproken over subsidies van de overheid en dit maakt het heel interessant voor gebruikers en een goede call to action. 
 
 **Deze bron onthouden https://www.verbeterjehuis.nl/**
 **Subsidies toevoegen in het project**
 
-![Untitled](https://user-images.githubusercontent.com/29665951/217003284-08498236-b56f-468d-a281-ee13c545d60f.png)
+[[https://user-images.githubusercontent.com/29665951/217003284-08498236-b56f-468d-a281-ee13c545d60f.png|width=600px]]
 
 Je kan ook op deze website een test doen of je huis duurzaam is en geeft dan tips wat je kan verbeteren https://www.verbeterjehuis.nl/wizard/. Dit is heel handig maar het geeft geen producten of dienste die je nu kunt kopen om je huis te verduurzamen en mijn doel is de gebruiker direct een actie te geven om zijn energieverbruik te verminderen.
 
-
-![Untitled](https://user-images.githubusercontent.com/29665951/217004200-1022e77a-f8fd-4209-98d6-7ab42f2eaad9.png)
+[[https://user-images.githubusercontent.com/29665951/217004200-1022e77a-f8fd-4209-98d6-7ab42f2eaad9.png|width=600px]]
 
 # Persona's
 ![blonde-man-gelukkige-uitdrukking_1194-2873](https://user-images.githubusercontent.com/29665951/217241380-6b225713-2bf7-4069-8f16-2e842246c555.jpg)
