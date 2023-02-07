@@ -1,12 +1,11 @@
 # Project voorstel
 Dit is een link naar mijn projectvoorstel
 
-Project voorstel v1
+Dit was mijn eerste project voorstel
 
 [Projectvoorstel_v1](https://github.com/timmit147/EnergieWijzer/files/10675279/Projectvoorstel_Tim-Meeuwsen_500825461_30-12-2022.pdf.pdf)
 
-
-Projectvoorstel v5
+Dit is mijn aangepaste project voorstel na aanpassingen.
 
 [Projectvoorstel_v5](https://github.com/timmit147/EnergieWijzer/files/10675158/Projectvoorstel.v5.pdf)
 
@@ -130,5 +129,4 @@ Het idee dat ik wil uitwerken is het huis dat laat zien wat je kan verduurzamen.
 Ik had ook een aantal bronnen gevonden die handig kunnen zijn in mijn project 
 https://www.consumentenbond.nl/isolatie/spouwmuurisolatie
 https://www.eigenhuis.nl/verduurzamen/maatregelen/isoleren-en-ventileren/spouwmuurisolatie
-
 
