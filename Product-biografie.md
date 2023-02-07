@@ -1,7 +1,14 @@
 # Project voorstel
 Dit is een link naar mijn projectvoorstel
 
-[Projectvoorstel v5.pdf](https://github.com/timmit147/EnergieWijzer/files/10675158/Projectvoorstel.v5.pdf)
+Project voorstel v1
+
+[Projectvoorstel_v1](https://github.com/timmit147/EnergieWijzer/files/10675279/Projectvoorstel_Tim-Meeuwsen_500825461_30-12-2022.pdf.pdf)
+
+
+Projectvoorstel v5
+
+[Projectvoorstel_v5](https://github.com/timmit147/EnergieWijzer/files/10675158/Projectvoorstel.v5.pdf)
 
 Mijn eerste projectvoorstel was dat ik gebruikers wilden informeren over de gevolgen van keuzes in de politiek en miscommunicatie voorkomen. Dit idee was toch te ambitieus en heb gekozen om het te houden op keuzes van energieverbruik. 
 
